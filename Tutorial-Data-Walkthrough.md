@@ -42,7 +42,7 @@ spm12w_prepare('parrec')
 spm12w_prepare('nifti')
 ```
 
-_Note_: If when you first run spm12w_prepare [or spm12w_tester('tests',0)] you receive the `BLAS loading error: dlopen: cannot load any more object with static TLS` then simply restart matlab and it should work. This error appears to be specific to Linux and has to do with a limited number of lib slots internal to Matlab. Read more about this error [here](http://stackoverflow.com/questions/19268293/matlab-error-cannot-open-with-static-tls). It should only occur during conversion from par/rec, afterwards you should never see it again! 
+__Note__: If when you first run spm12w_prepare [or spm12w_tester('tests',0)] you receive the `BLAS loading error: dlopen: cannot load any more object with static TLS` then simply restart matlab and it should work. This error appears to be specific to Linux and has to do with a limited number of lib slots internal to Matlab. Read more about this error [here](http://stackoverflow.com/questions/19268293/matlab-error-cannot-open-with-static-tls). It should only occur during conversion from par/rec, afterwards you should never see it again! 
 
 #### `spm12w_tester('tests',1)`
 ##### Preprocess the data and normalize to the EPI template
