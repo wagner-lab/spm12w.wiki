@@ -42,6 +42,8 @@ spm12w_prepare('parrec')
 spm12w_prepare('nifti')
 ```
 
+_Note_: If when you first run spm12w_prepare [or spm12w_tester('tests',0)] you receive the `BLAS loading error: dlopen: cannot load any more object with static TLS` then simply restart matlab and it should work. This error appears to be specific to Linux and has to do with a limited number of lib slots internal to Matlab. Read more about this error [here](http://stackoverflow.com/questions/19268293/matlab-error-cannot-open-with-static-tls). It should only occur during conversion from par/rec, afterwards you should never see it again! 
+
 #### `spm12w_tester('tests',1)`
 ##### Preprocess the data and normalize to the EPI template
 The preprocessing step relies on the `spm12w_preprocess` command. This command is a general purpose tool for preprocessing fMRI data according to parameters set in the parameters file (stored in scripts/p_tutorial.m). For the tutorial dataset, a number of parameters files are provided. In order to run spm12w on other datasets, these parameter files can be modified accordingly (see the section XXX in the wiki to learn more about the parameter files). The command to preprocess a subjects' fMRI data is as follows:
