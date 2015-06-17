@@ -42,6 +42,6 @@
     2. High pass filtering vs. detrending
     3. Parametric analyses (orthogonalization, mean-centering, and other issues)
 
-8. [[Future additions and issues|8.Future additions]]"
+8. [[Future additions and issues|8.Future additions]]:
     1. List of potential future functions and analysis types
     2. Unresolved issues
