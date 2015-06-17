@@ -17,6 +17,7 @@
     * Data formats and conversion to nifti (_spm12w_prepare.m_)
 
 3. [[The spm12w parameter files|3.spm12w parameter files]]:
+
     * The __p__ file (_preprocessing_)
     * The __glm__ file (_glm analysis_)
     * The __roi__ file (_roi analysis_)
