@@ -1,6 +1,6 @@
 # spm12w
 
-1. Downloading and installing spm12w:
+1. [[Downloading and installing spm12w|1.Downloading and installing spm12w]]:
     1. Downloading spm12w from github
         1. Why Git?
         2. Installing spm12w from github
