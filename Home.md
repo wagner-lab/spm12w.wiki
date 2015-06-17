@@ -1,10 +1,10 @@
 # spm12w
 
 1. [[Downloading and installing spm12w|1.Installing spm12w]]:
-    1. Downloading spm12w from github
-        1. Why Git?
-        2. Installing spm12w from github
-        3. Updating spm12w
+    * Downloading spm12w from github
+        * Why Git?
+        * Installing spm12w from github
+        * Updating spm12w
     2. Setting up the matlab paths
     3. Cross-platform compatibility
     4. Tutorial dataset and additional files provided with spm12w
