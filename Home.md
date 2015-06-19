@@ -41,6 +41,7 @@
     * Spot checking of how updates effect statistics
 
 7. [[FAQ and tips|7.FAQ and tips]]:
+    * Setting the bounding box for normalization. 
     * Motion
     * High pass filtering vs. detrending
     * Parametric analyses (orthogonalization, mean-centering, and other issues)
