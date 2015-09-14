@@ -57,13 +57,13 @@ spm12w_preprocess('sid','s01')
 
 #### `spm12w_tester('tests',4)`
 ##### Build and compute a first-level GLM
-The GLM modeling step relies on the `spm12w_glm_design` command. This command takes a series of task onset files and study parameters and builds a GLM design matrix and computes the parameter estimates for that design. The result of which is output to the root/analysis directory. Alternatively, `spm12w_glm_design` can compute a design matrix without data (for testing models and their efficiency prior to running a study). For more information see the page on GLM specification. The command to compute a GLM design for a subject is as follows:
+The GLM modeling step relies on the `spm12w_glm_compute` command. This command takes a series of task onset files and study parameters and builds a GLM design matrix and computes the parameter estimates for that design. The result of which is output to the root/analysis directory. Alternatively, `spm12w_glm_compute` can compute a design matrix without data (for testing models and their efficiency prior to running a study). For more information see the page on GLM specification. The command to compute a GLM design for a subject is as follows:
 
 ```Matlab
-spm12w_glm_design('sid','s01','glm_file','glm_tutorial.m')
-% Alternatively, if no parameters file is specified, spm12w_glm_design
+spm12w_glm_compute('sid','s01','glm_file','glm_tutorial.m')
+% Alternatively, if no parameters file is specified, spm12w_glm_compute
 % will open a dialog box allowing you to select the parameters file.
-spm12w_glm_design('sid','s01')
+spm12w_glm_compute('sid','s01')
 ```
 
 #### `spm12w_tester('tests',5)`
