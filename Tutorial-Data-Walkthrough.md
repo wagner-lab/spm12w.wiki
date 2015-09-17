@@ -71,10 +71,10 @@ spm12w_glm_compute('sid','s01')
 The GLM modeling step relies on the `spm12w_glm_design` command. This command takes a series of task onset files and study parameters and builds a GLM design matrix and computes the parameter estimates for that design. The result of which is output to the root/analysis directory. Alternatively, `spm12w_glm_design` can compute a design matrix without data (for testing models and their efficiency prior to running a study). For more information see the page on GLM specification. The command to compute a GLM design for a subject is as follows:
 
 ```Matlab
-spm12w_glm_contrasts('sid','s01','glm_file','glm_tutorial.m')
+spm12w_glm_contrast('sid','s01','glm_file','glm_tutorial.m')
 % Alternatively, if no parameters file is specified, spm12w_glm_contrasts
 % will open a dialog box allowing you to select the parameters file.
-spm12w_glm_contrasts('sid','s01')
+spm12w_glm_contrast('sid','s01')
 ```
 
 #### `spm12w_tester('tests',6)`
