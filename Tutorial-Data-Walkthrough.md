@@ -26,7 +26,7 @@ The tests available in spm12w_tester cover most of the functions provided with s
 The default is to run all tests. To do so you can enter `spm12w_tester` with no arguments and all of the above tests will be run (except for test 10 which resets the tutorial data). Alternatively, you can specify the keyword 'all' (e.g. `spm12w_tester('all')`). However, running all the tests can be time consuming (especially dartel normalization). A quicker way of testing spm12w is to specify a few of the main tests. Some tests need a list of subject ids to run on, if you do not provide these, spm12w_tester will open a dialog box asking you to specify the appropriate subjects. Note that if no subjects exist yet (i.e., you have not run the `spm12w_prepare` step from test 0, then you will be unable to select subjects but can still specify them manually). For instance, to run tests 0,1,4,5,6,7 on subjects s01 and s02, you can type:
 
 ```matlab
-spm12w_tester('tests', [0,1,4:7], 'sids', {'s01','s02')
+spm12w_tester('tests', [0,1,4:7], 'sids', {'s01','s02'})
 ```
 
 ## spm12w steps in detail
