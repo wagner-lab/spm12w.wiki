@@ -3,14 +3,13 @@
 ###### Feel free to edit the wiki, fix mistakes and update anything that is outdated. If you do so, please us Markdown. 
 
 1. [[Downloading and installing spm12w|1.Installing spm12w]]:
-    * Downloading spm12w from github
-        * Why Git?
-        * Installing spm12w from github
-        * Updating spm12w
-    * Setting up the matlab paths
+    * Install spm12
+    * Install spm12w from github
+    * Install optional tools
+    * Install ghostscript (windows only)
+    * Configure the Matlab path
+    * Additional files provided with spm12w
     * Cross-platform compatibility
-    * Tutorial dataset and additional files provided with spm12w
-    * Optional additional toolboxes 
 
 2. [[Testing spm12w with the tutorial dataset|2.Tutorial dataset]]:
     * Study directory struture
