@@ -12,7 +12,11 @@
     * Tutorial dataset and additional files provided with spm12w
     * Optional additional toolboxes 
 
-2. [[Preparing a study for use with spm12w|2.Preparing for spm12w]]:
+2. [[Testing spm12w with the tutorial dataset|2.Tutorial dataset]]:
+    * Study directory struture
+    * Data formats and conversion to nifti (_spm12w_prepare.m_)
+
+3. [[Preparing a study for use with spm12w|2.Preparing for spm12w]]:
     * Study directory struture
     * Data formats and conversion to nifti (_spm12w_prepare.m_)
 
