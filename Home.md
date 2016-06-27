@@ -7,7 +7,6 @@
     * Install ghostscript (windows only)
     * Configure the Matlab path
     * Additional files provided with spm12w
-    * Cross-platform compatibility
 
 2. [[Testing spm12w with the tutorial dataset|2.Tutorial dataset]]:
     * Study directory struture
