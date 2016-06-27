@@ -52,8 +52,8 @@ tools{6} = 'xjview_8.12'; % http://www.alivelearn.net/xjview8/download/
 gspath = 'C:\Program Files\gs\gs9.18\bin\';
 ```
 
-```
 Below is an example of the relevant variables for a Linux installation:
+```
 % spm12 and spm12w path variables (edit these)
 spm12_path  = '/lab/opt/matlab/spm12_6685';
 spm12w_path = '/lab/opt/matlab/spm12w/spm12w';
@@ -74,14 +74,25 @@ tools{6} = 'xjview_8.12'; % http://www.alivelearn.net/xjview8/download/
 gspath = '';
 ```
 
-
-
-
-
-
-
 ## Additional files provided with spm12w
+
+The additional_files directory provided with spm12w contained the following files that may prove useful when working with the packages:
+
+1. canonical.7z: The archive canonical.7z contains high quality brains in MNI space that may be used
+for visualization. These files need to be placed inside the spm12/canonical directory.
+
+2. spm12: Dead simple bash script to start matlab in terminal mode and run the spm12 path script.
+Only useful for Linux and possibly Mac.
+
+3. spm12path.m: Example script of how to setup your matlab paths for spm12 and spm12w. Although you can
+manually add spm12/spm12w and its associated directories to your Matlab path via the gui,
+this method is preferable as it allows multiple versions of spm12 and multiple branches
+of spm12w to coexist (simply change the paths in this script to point to other versions).
 
 ## The spm12w tutorial dataset
 
+The spm12w package comes with a small tutorial dataset (3 subjects) that allows you to test the various preprocessing and statistical modeling functions within spm12. It is recommended that you copy this directory from the repository location and into your home's Matlab directory and work from there. The tutorial dataset is continually being developed with new _recipes_ for preprocessing and GLM and ROI analyses to cover various use cases. It is recommended that you begin working with this dataset, as it provides a good means of testing that your installation is setup properly. If you encounter bugs with this dataset, then get in contact with us or submit an issue here [https://github.com/wagner-lab/spm12w/issues](https://github.com/wagner-lab/spm12w/issues). 
+
 ## Cross-platform compatibility
+
+In general spm12w is cross-platform compatible (Linux, Mac, Windows). The spm12w author typically tests on Linux (Ubuntu, CentOS) and Windows regularly. The Mac platform is reported to be working, however we have less experience with it. If you come across any platform specific bugs, do let us know.
