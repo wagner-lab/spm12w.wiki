@@ -1,7 +1,5 @@
 # spm12w
 
-###### Feel free to edit the wiki, fix mistakes and update anything that is outdated. If you do so, please us Markdown. 
-
 1. [[Downloading and installing spm12w|1.Installing spm12w]]:
     * Install spm12
     * Install spm12w from github
