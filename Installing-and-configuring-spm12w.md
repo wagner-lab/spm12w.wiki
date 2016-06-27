@@ -25,7 +25,7 @@ If you are on a PC platform running a Matlab version from 2015 onwards, your int
 
 Ghostscript can be downloaded from here: [http://ghostscript.com/download/gsdnld.html] (http://ghostscript.com/download/gsdnld.html). The provided installer will generally install the application to this directory: `C:\Program Files\gs\gs9.18\bin\'. Take note of this path as we will need it in the next step. 
 
-## Configuring the matlab path
+## Step 5 - Configuring the matlab path
 
 In order to facilitate configuring the matlab path for spm12w, we provide a script called `spm12path.m` in the *additional_files* directory of the repository. This script will facilitate adding spm12, spm12w and the tool directories to the matlab path. If you have followed the instructions thus far, you will only need to edit only the spm12_path, spm12w_path, tools_path and gspath variables. It is recommended that you copy this file to your home's Matlab directory prior to editing. 
 
@@ -74,7 +74,7 @@ tools{6} = 'xjview_8.12'; % http://www.alivelearn.net/xjview8/download/
 gspath = '';
 ```
 
-## Additional files provided with spm12w
+## Step 6 - Additional files provided with spm12w
 
 The additional_files directory provided with spm12w contained the following files that may prove useful when working with the packages:
 
@@ -89,10 +89,10 @@ manually add spm12/spm12w and its associated directories to your Matlab path via
 this method is preferable as it allows multiple versions of spm12 and multiple branches
 of spm12w to coexist (simply change the paths in this script to point to other versions).
 
-## The spm12w tutorial dataset
+## Step 7 - The spm12w tutorial dataset
 
 The spm12w package comes with a small tutorial dataset (3 subjects) that allows you to test the various preprocessing and statistical modeling functions within spm12. It is recommended that you copy this directory from the repository location and into your home's Matlab directory and work from there. The tutorial dataset is continually being developed with new _recipes_ for preprocessing and GLM and ROI analyses to cover various use cases. It is recommended that you begin working with this dataset, as it provides a good means of testing that your installation is setup properly. If you encounter bugs with this dataset, then get in contact with us or submit an issue here [https://github.com/wagner-lab/spm12w/issues](https://github.com/wagner-lab/spm12w/issues). 
 
-## Cross-platform compatibility
+## Step 8 - Cross-platform compatibility
 
 In general spm12w is cross-platform compatible (Linux, Mac, Windows). The spm12w author typically tests on Linux (Ubuntu, CentOS) and Windows regularly. The Mac platform is reported to be working, however we have less experience with it. If you come across any platform specific bugs, do let us know.
