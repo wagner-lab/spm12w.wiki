@@ -1,3 +1,6 @@
+![spm12w](https://dl.dropboxusercontent.com/u/1910916/wlab-spm12wiki/images/spm12wgui.gif)
+
+
 # spm12w
 
 1. [[Downloading and installing spm12w|1.Installing spm12w]]:
