@@ -27,6 +27,7 @@
     * The __voi__ file (_ppi analysis_) 
 
 4. [[spm12w preprocessing and analysis steps|4.spm12w analysis steps]]:
+    * The spm12w wall of buttons (i.e., the GUI). 
     * Pre-processing (_spm12w_preprocess.m_)
     * 1st level: estimating a GLM (_spm12w_glm_compute.m_)
     * 1st level: generating contrasts (_spm12w_glm_contrast.m_)
